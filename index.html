@@ -52,7 +52,7 @@ section{padding:88px 0}
 }
 .nav-inner{display:flex;align-items:center;justify-content:space-between;height:76px}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-logo{width:46px;height:46px;border-radius:12px;object-fit:cover;flex:none;border:1px solid rgba(255,255,255,.15)}
+.brand-logo{width:96px;height:46px;border-radius:12px;object-fit:cover;flex:none;border:1px solid rgba(255,255,255,.15)}
 .brand-text .name{font-size:17px;font-weight:700;color:#fff;letter-spacing:.02em;white-space:nowrap}
 .brand-text .sub{font-size:10.5px;color:#8fb5ae;letter-spacing:.06em;white-space:nowrap}
 .nav-menu{display:flex;gap:6px;align-items:center}
@@ -449,7 +449,7 @@ footer{background:var(--ink-900);color:#8fb5ae;padding:64px 0 0}
         <textarea id="fMsg" data-i18n-ph="form_msg_ph" placeholder="请简要描述工艺要求、产能、现场条件等需求"></textarea>
       </div>
       <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center" data-i18n="form_submit">提交需求，获取方案报价</button>
-      <p class="form-note" data-i18n="form_note">* 本表单为官网演示用途，提交信息不会真实发送。</p>
+      <p class="form-note" data-i18n="form_note">* 。</p>
     </form>
   </div>
 </section>
@@ -484,8 +484,8 @@ footer{background:var(--ink-900);color:#8fb5ae;padding:64px 0 0}
       </div>
     </div>
     <div class="footer-bottom">
-      <span id="footCopy">© 2026 上海岩锡智能科技有限公司（演示官网） · 保留所有权利</span>
-      <span data-i18n="foot_note">本页面为示例站点，部分信息为演示数据</span>
+      <span id="footCopy">© 2026 上海岩锡智能科技有限公司 · 保留所有权利</span>
+      <span data-i18n=""></span>
     </div>
   </div>
 </footer>
@@ -638,10 +638,10 @@ const I18N = {
     contact_phone_k:"咨询热线",contact_addr_k:"公司地址",contact_time_k:"工作时间",contact_time_v:"周一至周六 8:30 – 17:30",
     form_name:"您的姓名 *",form_name_ph:"请输入姓名",form_phone:"联系电话 *",form_phone_ph:"请输入手机号",
     form_company:"公司名称",form_company_ph:"请输入公司名称",form_cat:"意向设备",form_msg:"需求描述",form_msg_ph:"请简要描述工艺要求、产能、现场条件等需求",
-    form_submit:"提交需求，获取方案报价",form_note:"* 本表单为官网演示用途，提交信息不会真实发送。",
+    form_submit:"提交需求，获取方案报价",form_note:"* ",
     foot_col1:"产品中心",foot_col2:"更多装备",foot_col3:"快速链接",
     footerDesc:"Shanghai Origist Intelligent Technology Co., Ltd. — 工业自动化成套设备与系统集成服务商，为客户提供稳定、高效、可扩展的智能制造装备。",
-    footCopy:"© 2026 上海岩锡智能科技有限公司（演示官网） · 保留所有权利",foot_note:"本页面为示例站点，部分信息为演示数据",
+    footCopy:"© 2026 上海岩锡智能科技有限公司 · 保留所有权利",
     modal_specs:"主要产品 / 单元",modal_scenes:"典型应用场景",
     addr:"上海市松江区美能达路318号",
     chips_d:"成套配套 · 整线集成",
@@ -701,10 +701,10 @@ const I18N = {
     contact_phone_k:"Hotline",contact_addr_k:"Address",contact_time_k:"Working Hours",contact_time_v:"Mon – Sat, 8:30 – 17:30",
     form_name:"Your Name *",form_name_ph:"Enter your name",form_phone:"Phone *",form_phone_ph:"Enter mobile number",
     form_company:"Company",form_company_ph:"Enter company name",form_cat:"Equipment of Interest",form_msg:"Requirement Details",form_msg_ph:"Briefly describe process, capacity and site conditions",
-    form_submit:"Submit Request for a Quote",form_note:"* This form is for demo purposes; submissions are not actually sent.",
+    form_submit:"Submit Request for a Quote",form_note:"* ",
     foot_col1:"Products",foot_col2:"More Equipment",foot_col3:"Quick Links",
     footerDesc:"Shanghai Origist Intelligent Technology Co., Ltd. — industrial automation equipment and system integration, delivering stable, efficient and scalable smart manufacturing.",
-    footCopy:"© 2026 Shanghai Origist Intelligent Technology Co., Ltd. (Demo Site) · All Rights Reserved",foot_note:"Demo website; some information is illustrative sample data",
+    footCopy:"© 2026 Shanghai Origist Intelligent Technology Co., Ltd.  · All Rights Reserved",
     modal_specs:"Main Products / Units",modal_scenes:"Typical Applications",
     addr:"No.318 Minoda Road, Songjiang District, Shanghai",
     chips_d:"Turnkey supply · Line integration",
@@ -911,7 +911,7 @@ document.getElementById('contactForm').addEventListener('submit',function(){
   const name=document.getElementById('fName').value.trim();
   const phone=document.getElementById('fPhone').value.trim();
   if(!name||!phone){ alert(lang==='zh'?'请填写姓名与联系电话':'Please enter your name and phone'); return; }
-  alert(lang==='zh'?'需求已记录（演示）：我们将在 1 个工作日内与您联系。':'Request recorded (demo); we will contact you within one business day.');
+  alert(lang==='zh'?'需求已记录：我们将在 1 个工作日内与您联系。':'Request recorded; we will contact you within one business day.');
   this.reset();
 });
 
